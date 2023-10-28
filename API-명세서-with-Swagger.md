@@ -26,7 +26,7 @@
 생성된 디렉토리의 `openapi3.yaml`을 swagger서버에 마운트하여 swagger 서버가 문서를 인식할 수 있도록 구성했습니다.
 실행을 위해서는 `{projectRoot}/docs/docker-compose-swagger-ui.yaml` 도커 컴포즈 파일을 실행주시면 됩니다.
 ```
-docker compose up -f docker-compose-swagger-ui.yaml
+docker-compose up -f docker-compose-swagger-ui.yaml
 ```
 
 # 3. API 문서보기
