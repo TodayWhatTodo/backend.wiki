@@ -6,3 +6,4 @@
 * [erd 설계 문서](https://www.erdcloud.com/d/JFrXJwWkaAP6XscDK) <br>
 * [swagger-ui reference](https://springdoc.org/) <br> 
 * [spring rest docs reference](https://docs.spring.io/spring-restdocs/docs/current/reference/htmlsingle/) <br>
+* [openapi3 생성 라이브러리](https://github.com/ePages-de/restdocs-api-spec)
