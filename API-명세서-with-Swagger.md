@@ -30,3 +30,10 @@ docker-compose up -f docker-compose-swagger-ui.yaml
 
 # Issue
 해당 과정을 진행하면서 생기는 오류는 Isuues에 등록하거나 연락을 주시면 확인 후 오류를 수정하거나 문서를 고도화하여 문서를 볼 수 있도록 조치를 취하겠습니다.
+
+# 개발 현황
+## User
+* 프로필 조회 API (200)
+
+## Notify
+* 알람 목록 조회 API (200)
